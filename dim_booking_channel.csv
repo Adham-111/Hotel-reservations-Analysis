@@ -1,0 +1,27 @@
+market_segment,distribution_channel,channel_id,segment_name,distribution_name
+Direct,Direct,1,Direct Booking,Direct Distribution
+Corporate,Corporate,2,Corporate Clients,Corporate Distribution
+Online TA,TA/TO,3,Online Travel Agency,Travel Agent / Tour Operator
+Offline TA/TO,TA/TO,4,Offline Travel Agent / Tour Operator,Travel Agent / Tour Operator
+Complementary,Direct,5,Free Stay / Complimentary,Direct Distribution
+Direct,TA/TO,6,Direct Booking,Travel Agent / Tour Operator
+Groups,Direct,7,Group Booking,Direct Distribution
+Groups,Corporate,8,Group Booking,Corporate Distribution
+Offline TA/TO,Direct,9,Offline Travel Agent / Tour Operator,Direct Distribution
+Groups,TA/TO,10,Group Booking,Travel Agent / Tour Operator
+Corporate,Direct,11,Corporate Clients,Direct Distribution
+Complementary,TA/TO,12,Free Stay / Complimentary,Travel Agent / Tour Operator
+Complementary,Corporate,13,Free Stay / Complimentary,Corporate Distribution
+Direct,Corporate,14,Direct Booking,Corporate Distribution
+Corporate,TA/TO,15,Corporate Clients,Travel Agent / Tour Operator
+Online TA,Direct,16,Online Travel Agency,Direct Distribution
+Online TA,Corporate,17,Online Travel Agency,Corporate Distribution
+Direct,Undefined,18,Direct Booking,Undefined Distribution
+Offline TA/TO,Corporate,19,Offline Travel Agent / Tour Operator,Corporate Distribution
+Undefined,Undefined,20,Other,Undefined Distribution
+Online TA,Undefined,21,Online Travel Agency,Undefined Distribution
+Online TA,GDS,22,Online Travel Agency,Global Distribution System
+Aviation,Corporate,23,Airline Staff / Aviation,Corporate Distribution
+Offline TA/TO,GDS,24,Offline Travel Agent / Tour Operator,Global Distribution System
+Aviation,TA/TO,25,Airline Staff / Aviation,Travel Agent / Tour Operator
+Direct,GDS,26,Direct Booking,Global Distribution System

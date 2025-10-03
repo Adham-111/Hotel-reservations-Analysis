@@ -1,0 +1,6 @@
+meal,meal_name,meal_id
+BB,Bed& Breakfast,1
+FB,Full Board,2
+HB,Half Board,3
+SC,Self catering,4
+Undefined,Undefined,5
