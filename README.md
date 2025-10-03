@@ -4,6 +4,12 @@
 The goal of this project is to analyze hotel reservation data to uncover booking trends, revenue patterns, customer behaviors, and operational challenges.  
 The final deliverable includes a **Power BI Dashboard** with interactive pages for decision-making support.
 
+
+
+https://github.com/user-attachments/assets/11893b55-ce8d-4c2e-94f0-b072a3e46095
+
+
+
 ---
 
 ## 📂 Project Steps
